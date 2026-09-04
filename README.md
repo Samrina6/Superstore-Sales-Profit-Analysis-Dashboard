@@ -58,3 +58,6 @@ The dashboard includes:
 ## Conclusion
 
 The Power BI dashboard provides an overview of Superstore sales and profit performance and highlights important patterns across products, categories, customers, and regions. The analysis can help identify strong-performing areas and understand factors affecting profitability.
+
+##  Author
+**Samrina**
